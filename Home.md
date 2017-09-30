@@ -2,6 +2,10 @@ Welcome to the EyeTracker wiki!
 
 以下にFAQを記載する。
 
+- Windows10上でISE14.7を動作させるには
+
+XilinxからWindows 10での動作保証はされていません。これらの回避策として仮想環境上でLinux OS(具体的にはCentOS)上で動作させることを推奨しているようです。Support OSはWindows 7までなのでWindows 8以降は仮想環境/Linux OS上でISEを実行ください。 
+
 - Console上でbitstreamを生成するには
 
 designs\FPGAディレクトリ下で下記コマンドを実行する
